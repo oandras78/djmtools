@@ -1,24 +1,17 @@
 # DJMTools website
 
-A responsive static landing page for DJMTools, intended for GitHub Pages.
+DJMTools – Hungarian-first landing page for free, open-source Windows music tools.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-1. Upload `index.html`, `style.css`, and `script.js` to the root of the repository.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then Save.
-5. Wait for the Pages deployment to finish.
+Repository: https://github.com/oandras78/djmtools  
+Website: https://oandras78.github.io/djmtools/
 
-With the repository named `djmtools`, the project site URL is:
-`https://oandras78.github.io/djmtools/`
+In GitHub, open **Settings → Pages** and choose:
+- Source: Deploy from a branch
+- Branch: `main`
+- Folder: `/ (root)`
 
-If the repository still has the old name `djmtools.github.io`, rename it in **Settings → General → Repository name** to `djmtools`.
+Upload the files in this ZIP directly to the repository root (do not upload the containing folder).
 
-## Before public launch
-
-- Replace the temporary GitHub profile links on each tool card with the exact repository and release URLs.
-- Confirm each program's current description, version, supported Windows versions, and license.
-- Add actual screenshots or program icons if desired.
-
-The page uses Google Fonts (DM Sans and Space Grotesk) when internet access is available; system fonts remain as fallback.
+The program cards currently point to the GitHub profile until individual project repositories and release links are available.

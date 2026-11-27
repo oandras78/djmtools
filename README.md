@@ -10,8 +10,10 @@ A responsive static landing page for DJMTools, intended for GitHub Pages.
 4. Select branch **main** and folder **/(root)**, then Save.
 5. Wait for the Pages deployment to finish.
 
-This repository name (`djmtools.github.io`) is a project site, so its URL is normally:
+With the repository named `djmtools`, the project site URL is:
 `https://oandras78.github.io/djmtools/`
+
+If the repository still has the old name `djmtools.github.io`, rename it in **Settings → General → Repository name** to `djmtools`.
 
 ## Before public launch
 
